@@ -2,12 +2,12 @@ import 'dart:io' show Platform;
 import 'package:package_info_plus/package_info_plus.dart';
 
 class AppConst {
-  static const userAgentAppName = "OpenNutriTracker";
+  static const userAgentAppName = "NutritionManager";
   static const platformNameAndroid = "Android";
   static const platformNameIOS = "iOS";
-  static const reportErrorEmail = "opennutritracker-dev@pm.me";
+  static const reportErrorEmail = "nutritionmanager-dev@pm.me";
   static const sourceCodeUrl =
-      "https://github.com/simonoppowa/OpenNutriTracker";
+      "https://github.com/Anuraagsingh132/NutritionManager";
 
   static Future<String> getVersionNumber() async {
     PackageInfo packageInfo = await PackageInfo.fromPlatform();

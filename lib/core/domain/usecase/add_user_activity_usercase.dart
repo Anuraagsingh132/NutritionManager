@@ -1,5 +1,5 @@
-import 'package:opennutritracker/core/data/repository/user_activity_repository.dart';
-import 'package:opennutritracker/core/domain/entity/user_activity_entity.dart';
+import 'package:nutritionmanager/core/data/repository/user_activity_repository.dart';
+import 'package:nutritionmanager/core/domain/entity/user_activity_entity.dart';
 
 class AddUserActivityUsecase {
   final UserActivityRepository _userActivityRepository;

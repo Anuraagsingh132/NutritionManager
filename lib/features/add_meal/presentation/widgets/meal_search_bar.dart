@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/utils/custom_icons.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nutritionmanager/core/utils/custom_icons.dart';
+import 'package:nutritionmanager/generated/l10n.dart';
 
 class MealSearchBar extends StatelessWidget {
   final ValueNotifier<String> searchStringListener;
