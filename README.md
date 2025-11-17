@@ -75,7 +75,7 @@ This project is licensed under the GNU General Public License v3.0 License. See 
 ## Contact
 For questions, suggestions, or collaborations, feel free to contact the project maintainer:
 
-Simon Oppowa
+Anuraag Singh
 
 - GitHub: [@AnuraagSingh](https://github.com/Anuraagsingh132)
 - Email: [NutritionManager-dev@pm.me](mailto:NutritionManager-dev@pm.me)
